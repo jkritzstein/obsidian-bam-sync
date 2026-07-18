@@ -1,0 +1,9 @@
+{
+  "id": "bam-sync",
+  "name": "BAM Sync",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Syncs this vault with a private GitHub repository so the BAM assistant can search your second brain and propose (approval-gated) edits.",
+  "author": "Jarrad K",
+  "isDesktopOnly": false
+}
